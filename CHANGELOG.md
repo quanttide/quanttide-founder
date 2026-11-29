@@ -31,6 +31,7 @@
 
 - **qtgame-love 与 qtgame-war 意图分拆至 `domains/quanttide-game`**：`data/intention` 的 `qtgame-love/`（恋爱游戏意图）与 `data/roadmap` 的 `game/`（豫东战役战棋作战指令）迁出至 `quanttide-intention-of-game-development` 的 `qtgame-love/`、`qtgame-war/`；两个源仓 README/index/myst 目录同步，父仓指针更新，源侧不留副本
 - **game 日志分拆至 `domains/quanttide-game`**：`data/journal` 的 `game/` 分区 4 篇日志迁出至 `quanttide-journal-of-game-development`，按域/月重排（豫东战棋两篇入 `qtgame-war/`、研发反馈与奇迹暖暖构想两篇入 `default/`）；父仓指针更新，源侧不留副本
+- **游戏归档分拆至 `domains/quanttide-game`**：`data/archive` 的游戏主线归档（`game/` 29 份、`context/game/` 2 份、`profile/game/` 1 份，共 32 份）迁出至 `quanttide-archive-of-game-development`，按资产类型重新分类（journal/profile/insight/intention/roadmap/report/brochure/bylaw/specification/handbook/essay/platform），正文不变；源仓 README/AGENTS/CONTRIBUTING 结构条目同步，父仓指针更新，源侧不留副本
 - **`meta-classify` 停发，随 CLI 发布的 Skill 十二条变十一条**：CLI 淘汰 `meta` 子命令（资产图式抽进 `asset` 契约独立成活），Skill 正文随之下线；AGENTS.md、CONTRIBUTING.md 与 `.agents/README.md` 名单同步，后者同时补上此前漏记的 `code-reflect`、`code-review`、`write-review`
 - **qtgame-war 内容分拆至 `domains/quanttide-war`**：`data/roadmap`、`data/profile`、`data/insight`、`data/brochure`、`data/intention` 五仓的 `qtgame-war/` 分区与 `docs/tutorial` 的 `war/` 三部曲，分别迁出为独立仓 `quanttide-{类型}-of-war-gaming` 与 `quanttide-tutorial-of-war-gaming`；六子模块指针同步，各仓 index/README/myst 目录同步
 - **移除 `assets/qtgame-war` 子模块**：`quanttide/qtgame-war` 不再挂入本仓；README 的目录树与子模块表同步
