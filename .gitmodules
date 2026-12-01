@@ -5,9 +5,6 @@
 	path = apps/qtfounder
 	url = https://github.com/quanttide/qtfounder
 	branch = main
-[submodule "assets/fiction"]
-	path = assets/fiction
-	url = https://github.com/quanttide/quanttide-fiction-of-founder.git
 [submodule "data/context"]
 	path = data/context
 	url = https://github.com/quanttide/quanttide-context-of-founder.git

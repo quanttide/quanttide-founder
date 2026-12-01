@@ -16,6 +16,10 @@
 
 ## [Unreleased]
 
+### Removed
+
+- assets/fiction（quanttide-fiction-of-founder）改挂至 quanttide-fiction 领域 assets/founder
+
 ### Added
 
 - **新增 `apps/qtgame-love` 子模块**：`quanttide/qtgame-love`（量潮恋爱游戏，以 fiction 为原型、创始人已授权公司）挂进 `apps/`，与 `apps/qtfounder` 并列；README 的目录树与子模块表同步
