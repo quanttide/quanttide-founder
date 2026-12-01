@@ -62,3 +62,6 @@
 [submodule "docs/tutorial"]
 	path = docs/tutorial
 	url = https://github.com/quanttide/quanttide-tutorial-of-founder
+[submodule "assets/fiction"]
+	path = assets/fiction
+	url = https://github.com/quanttide/quanttide-fiction-of-founder.git

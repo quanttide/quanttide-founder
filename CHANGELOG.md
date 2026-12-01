@@ -16,6 +16,8 @@
 
 ## [Unreleased]
 
+- assets/fiction（quanttide-fiction-of-founder）保留在本仓挂载——创作土壤仍在创始人第二大脑；同一仓同时挂 fiction 领域 assets/founder
+
 ### Removed
 
 - assets/fiction（quanttide-fiction-of-founder）改挂至 quanttide-fiction 领域 assets/founder
