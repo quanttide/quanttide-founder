@@ -68,3 +68,6 @@
 [submodule "assets/comic"]
 	path = assets/comic
 	url = https://github.com/quanttide/quanttide-comic-of-founder.git
+[submodule "assets/drama"]
+	path = assets/drama
+	url = https://github.com/quanttide/quanttide-drama-of-founder.git
