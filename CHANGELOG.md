@@ -16,6 +16,7 @@
 
 ## [Unreleased]
 
+- 注册 assets/comic（quanttide-comic-of-founder）：创始人漫画作品仓骨架；同一仓同时挂 comic 领域 assets/founder
 - assets/fiction（quanttide-fiction-of-founder）保留在本仓挂载——创作土壤仍在创始人第二大脑；同一仓同时挂 fiction 领域 assets/founder
 
 ### Removed

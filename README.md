@@ -25,6 +25,7 @@ quanttide-founder/
 |------|------|------|
 | `apps/qtfounder` | qtfounder | site/v0.0.1-4-g51cb1a1 |
 | `assets/blog` | quanttide-blog-of-founder | main |
+| `assets/comic` | quanttide-comic-of-founder | main |
 | `assets/fiction` | quanttide-fiction-of-founder | v1.0.0 |
 | `data/archive` | quanttide-archive-of-founder | v1.2.0 |
 | `data/brochure` | quanttide-brochure-of-founder | main |
