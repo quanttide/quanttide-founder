@@ -16,6 +16,8 @@
 
 ## [Unreleased]
 
+- fiction 内容三处（context/insight/journal 下的 `fiction/`）迁至 quanttide-*-of-fiction-production：创作土壤保留在 `assets/fiction`，领域内容归 fiction 领域
+
 - 12 件隔天内容经 `qtfounder asset maintain` 按资产契约入长期记忆仓：`data/insight/default/`、`data/journal/{default,game,credit}/`、`data/report/game/`、`data/roadmap/credit/`；当天日志 2026-12-03 留 context
 - 注册 assets/drama（quanttide-drama-of-founder）：创始人短剧作品仓骨架；同一仓同时挂 drama 领域 assets/founder
 - 注册 assets/comic（quanttide-comic-of-founder）：创始人漫画作品仓骨架；同一仓同时挂 comic 领域 assets/founder
