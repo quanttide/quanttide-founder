@@ -13,7 +13,7 @@ Agent 会根据用户输入自动匹配 Skill，也可直接调用：
 | [devops-audit](skills/devops-audit/SKILL.md) | "审查"、"review" | 流程审查 |
 | [git-submodule](skills/git-submodule/SKILL.md) | "子模块"、"submodule" | 子模块管理 |
 
-`code-reflect`、`code-review`、`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize`、`write-express`、`write-review` 十条随 `qtfounder` CLI 发布，正文在 `apps/qtfounder/src/cli/skills/`，装在 `~/.agents/skills/`，本目录不再保留。
+十条装在 `~/.agents/skills/`，本目录不再保留：`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize` 六条随 `qtfounder` CLI 发布（正文在 `apps/qtfounder/src/cli/skills/`），`write-express`、`write-review` 随 `write` 命令迁 qtcloud-write，`code-reflect`、`code-review` 随 `code` 命令迁 qtcloud-code（各在所属仓 `src/cli/skills/`），由所属 CLI 发布。
 
 ## 目录结构
 

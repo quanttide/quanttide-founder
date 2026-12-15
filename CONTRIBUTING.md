@@ -13,8 +13,10 @@
 | [product-organize](apps/qtfounder/src/cli/skills/product-organize/SKILL.md) | 需求归档与清缓存 | "归档需求"、"汇总澄清记录"、"清缓存" |
 | [write-express](https://github.com/quanttide/qtcloud-write/blob/main/src/cli/skills/write-express/SKILL.md) | 表达改写 | "改写"、"太密"、"像口号" |
 | [write-review](https://github.com/quanttide/qtcloud-write/blob/main/src/cli/skills/write-review/SKILL.md) | 读者视角的文档评审 | "评审"、"读者卡在哪"、"好不好读" |
+| [code-reflect](https://github.com/quanttide/qtcloud-code/blob/main/src/cli/skills/code-reflect/SKILL.md) | 架构反思与路线图回写 | "反思"、"复盘"、"路线图" |
+| [code-review](https://github.com/quanttide/qtcloud-code/blob/main/src/cli/skills/code-review/SKILL.md) | 代码功能审查 | "审查代码"、"功能还对不对" |
 
-`code-reflect`、`code-review`、`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize` 八条随 `qtfounder` CLI 发布，正文在 `apps/qtfounder/src/cli/skills/`；`write-express`、`write-review` 已随 `write` 命令迁到 qtcloud-write 仓（`src/cli/skills/`），改由 `material` CLI 发布（表达审计命令 `qtfounder write` 整体下线）。都装在 `~/.agents/skills/`，不在本仓维护。
+`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize` 六条随 `qtfounder` CLI 发布，正文在 `apps/qtfounder/src/cli/skills/`；`write-express`、`write-review` 已随 `write` 命令迁到 qtcloud-write 仓（`src/cli/skills/`），改由 `material` CLI 发布（表达审计命令 `qtfounder write` 整体下线）；`code-reflect`、`code-review` 已随 `code` 命令迁到 qtcloud-code 仓（`src/cli/skills/`），改由 `qtcloud-code` 发布（`qtfounder code` 整体下线）。都装在 `~/.agents/skills/`，不在本仓维护。
 
 每个 Skill 的 `SKILL.md` 包含：触发词、规则、工作流步骤。
 
