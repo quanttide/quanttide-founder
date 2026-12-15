@@ -11,10 +11,10 @@
 | [git-submodule](.agents/skills/git-submodule/SKILL.md) | 子模块管理 | "子模块"、"submodule" |
 | [devops-audit](.agents/skills/devops-audit/SKILL.md) | 流程审查 | "审查"、"review" |
 | [product-organize](apps/qtfounder/src/cli/skills/product-organize/SKILL.md) | 需求归档与清缓存 | "归档需求"、"汇总澄清记录"、"清缓存" |
-| [write-express](apps/qtfounder/src/cli/skills/write-express/SKILL.md) | 表达改写 | "改写"、"太密"、"像口号" |
-| [write-review](apps/qtfounder/src/cli/skills/write-review/SKILL.md) | 读者视角的文档评审 | "评审"、"读者卡在哪"、"好不好读" |
+| [write-express](https://github.com/quanttide/qtcloud-write/blob/main/src/cli/skills/write-express/SKILL.md) | 表达改写 | "改写"、"太密"、"像口号" |
+| [write-review](https://github.com/quanttide/qtcloud-write/blob/main/src/cli/skills/write-review/SKILL.md) | 读者视角的文档评审 | "评审"、"读者卡在哪"、"好不好读" |
 
-`code-reflect`、`code-review`、`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize`、`write-express`、`write-review` 十条随 `qtfounder` CLI 发布，正文在 `apps/qtfounder/src/cli/skills/`，装在 `~/.agents/skills/`，不在本仓维护。
+`code-reflect`、`code-review`、`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize` 八条随 `qtfounder` CLI 发布，正文在 `apps/qtfounder/src/cli/skills/`；`write-express`、`write-review` 已随 `write` 命令迁到 qtcloud-write 仓（`src/cli/skills/`），改由 `material` CLI 发布（表达审计命令 `qtfounder write` 整体下线）。都装在 `~/.agents/skills/`，不在本仓维护。
 
 每个 Skill 的 `SKILL.md` 包含：触发词、规则、工作流步骤。
 
