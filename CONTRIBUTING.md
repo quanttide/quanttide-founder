@@ -2,21 +2,21 @@
 
 ## Skill 概览
 
-本项目将高频工作流封装为 Skill，位于 `.agents/skills/` 目录：
+本项目将高频工作流封装为 Skill，现已全部迁出，不再住本仓 `.agents/skills/`：
 
 | Skill | 用途 | 触发词 |
 |-------|------|--------|
 | [qtcloud-github-commit](https://github.com/quanttide/qtcloud-github/blob/main/assets/skills/qtcloud-github-commit/SKILL.md) | 规范提交 | "提交"、"commit" |
 | [qtcloud-github-release](https://github.com/quanttide/qtcloud-github/blob/main/assets/skills/qtcloud-github-release/SKILL.md) | 发布 Release | "发布"、"release" |
 | [qtcloud-github-submodule](https://github.com/quanttide/qtcloud-github/blob/main/assets/skills/qtcloud-github-submodule/SKILL.md) | 子模块管理 | "子模块"、"submodule" |
-| [devops-audit](.agents/skills/devops-audit/SKILL.md) | 流程审查 | "审查"、"review" |
+| [qtcloud-github-audit](https://github.com/quanttide/qtcloud-github/blob/main/assets/skills/qtcloud-github-audit/SKILL.md) | 流程审查 | "审查"、"review" |
 | [product-organize](apps/qtfounder/src/cli/skills/product-organize/SKILL.md) | 需求归档与清缓存 | "归档需求"、"汇总澄清记录"、"清缓存" |
 | [write-express](https://github.com/quanttide/qtcloud-write/blob/main/src/cli/skills/write-express/SKILL.md) | 表达改写 | "改写"、"太密"、"像口号" |
 | [write-review](https://github.com/quanttide/qtcloud-write/blob/main/src/cli/skills/write-review/SKILL.md) | 读者视角的文档评审 | "评审"、"读者卡在哪"、"好不好读" |
 | [code-reflect](https://github.com/quanttide/qtcloud-code/blob/main/src/cli/skills/code-reflect/SKILL.md) | 架构反思与路线图回写 | "反思"、"复盘"、"路线图" |
 | [code-review](https://github.com/quanttide/qtcloud-code/blob/main/src/cli/skills/code-review/SKILL.md) | 代码功能审查 | "审查代码"、"功能还对不对" |
 
-`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize` 六条随 `qtfounder` CLI 发布，正文在 `apps/qtfounder/src/cli/skills/`；`write-express`、`write-review` 已随 `write` 命令迁到 qtcloud-write 仓（`src/cli/skills/`），改由 `material` CLI 发布（表达审计命令 `qtfounder write` 整体下线）；`code-reflect`、`code-review` 已随 `code` 命令迁到 qtcloud-code 仓（`src/cli/skills/`），改由 `qtcloud-code` 发布（`qtfounder code` 整体下线）。都装在 `~/.agents/skills/`，不在本仓维护。`git-commit`、`git-submodule`、`devops-release` 三条已迁到 qtcloud-github 仓（`assets/skills/`），改名 `qtcloud-github-commit`、`qtcloud-github-submodule`、`qtcloud-github-release`。
+`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize` 六条随 `qtfounder` CLI 发布，正文在 `apps/qtfounder/src/cli/skills/`；`write-express`、`write-review` 已随 `write` 命令迁到 qtcloud-write 仓（`src/cli/skills/`），改由 `material` CLI 发布（表达审计命令 `qtfounder write` 整体下线）；`code-reflect`、`code-review` 已随 `code` 命令迁到 qtcloud-code 仓（`src/cli/skills/`），改由 `qtcloud-code` 发布（`qtfounder code` 整体下线）。都装在 `~/.agents/skills/`，不在本仓维护。`git-commit`、`git-submodule`、`devops-release`、`devops-audit` 四条已迁到 qtcloud-github 仓（`assets/skills/`），改名 `qtcloud-github-commit`、`qtcloud-github-submodule`、`qtcloud-github-release`、`qtcloud-github-audit`。
 
 每个 Skill 的 `SKILL.md` 包含：触发词、规则、工作流步骤。
 
@@ -26,11 +26,13 @@ Agent 会根据用户输入的触发词自动匹配对应的 Skill 并执行。
 
 ## 维护 Skill
 
+本仓 `.agents/skills/` 已清空，新技能落所属产品仓（Git/GitHub 类落在 `qtcloud-github` 仓 `assets/skills/`，目录名与 frontmatter `name` 用 `qtcloud-github-` 前缀）。
+
 ### 新建 Skill
 
 ```bash
-mkdir -p .agents/skills/<name>
-# 创建 .agents/skills/<name>/SKILL.md
+mkdir -p assets/skills/<qtcloud-github-前缀名>
+# 创建 assets/skills/<qtcloud-github-前缀名>/SKILL.md
 ```
 
 SKILL.md 模板：
@@ -59,12 +61,12 @@ SKILL.md 模板：
 
 ### 修改 Skill
 
-直接编辑 `.agents/skills/<name>/SKILL.md`，提交变更即可。
+直接编辑所属仓的 `assets/skills/<name>/SKILL.md`，提交变更即可。
 
 ### 删除 Skill
 
 ```bash
-rm -rf .agents/skills/<name>
+rm -rf assets/skills/<name>
 ```
 
 ## 提交规范
