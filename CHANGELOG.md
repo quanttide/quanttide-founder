@@ -16,6 +16,7 @@
 
 ## [Unreleased]
 
+- Skill 三条迁出至 qtcloud-github 仓 `assets/skills/`：`git-commit` → `qtcloud-github-commit`、`git-submodule` → `qtcloud-github-submodule`、`devops-release` → `qtcloud-github-release`；本仓 `.agents/skills/` 只剩 `devops-audit`
 - fiction 内容三处（context/insight/journal 下的 `fiction/`）迁至 quanttide-*-of-fiction-production：创作土壤保留在 `assets/fiction`，领域内容归 fiction 领域
 
 - 12 件隔天内容经 `qtfounder asset maintain` 按资产契约入长期记忆仓：`data/insight/default/`、`data/journal/{default,game,credit}/`、`data/report/game/`、`data/roadmap/credit/`；当天日志 2026-12-03 留 context

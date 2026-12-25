@@ -212,12 +212,12 @@ validate_release() {
 validate_release "v0.4.0"
 ```
 
-## 集成到 devops-release
+## 集成到 qtcloud-github-release
 
-在 devops-release 的预检查步骤中调用：
+在 qtcloud-github-release 的预检查步骤中调用：
 
 ```bash
-# 在 .agents/skills/devops-release/SKILL.md 中
+# 在 qtcloud-github-release 的 SKILL.md 中
 # 步骤 1. 预检查
 
 # 调用 devops-audit

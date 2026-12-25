@@ -15,9 +15,9 @@
 |------|---------|
 | 装/查 Git 钩子 | `qtfounder git hook install` / `status` |
 | 查子模块指针 | `qtfounder git submodule check` |
-| 提交变更 | Skill: `git-commit`（规范见 CONTRIBUTING） |
-| 发布 Release | Skill: `devops-release` |
-| 修改子模块 | Skill: `git-submodule` |
+| 提交变更 | Skill: `qtcloud-github-commit`（在 qtcloud-github 仓 `assets/skills/`；规范见 CONTRIBUTING） |
+| 发布 Release | Skill: `qtcloud-github-release`（在 qtcloud-github 仓 `assets/skills/`） |
+| 修改子模块 | Skill: `qtcloud-github-submodule`（在 qtcloud-github 仓 `assets/skills/`） |
 | 流程审查 | Skill: `devops-audit` |
 | 记录日报 | `data/context/default/YYYY-MM-DD.md`（当天放集根，更早日志在 `data/context/default/journal/`） |
 | 记一次澄清 / 立规则 | Skill: `product-collect`（调 `qtfounder product clarify`） |
@@ -35,7 +35,7 @@
 | 写一次性脚本 | `examples/quanttide-founder-lab/examples/`，不写临时目录 |
 | 装 Skill 到系统位置 | `qtfounder agent skill install`（缺省 `~/.agents/skills`；只装某个仓加 `--root`，`check` 查差异） |
 
-`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize` 六条随 `qtfounder` 发布，正文在 `apps/qtfounder/src/cli/skills/`；`write-express`、`write-review` 随 `write` 命令迁到 qtcloud-write（`src/cli/skills/`），改由 `material` CLI 发布；`code-reflect`、`code-review` 随 `code` 命令迁到 qtcloud-code（`src/cli/skills/`），改由 `qtcloud-code` 发布。十条都装在 `~/.agents/skills/`；本仓 `.agents/skills/` 不再保留这些。
+`design-review`、`execute-collect`、`language-govern`、`think-reflect`、`product-collect`、`product-organize` 六条随 `qtfounder` 发布，正文在 `apps/qtfounder/src/cli/skills/`；`write-express`、`write-review` 随 `write` 命令迁到 qtcloud-write（`src/cli/skills/`），改由 `material` CLI 发布；`code-reflect`、`code-review` 随 `code` 命令迁到 qtcloud-code（`src/cli/skills/`），改由 `qtcloud-code` 发布。十条都装在 `~/.agents/skills/`；本仓 `.agents/skills/` 不再保留这些。`git-commit`、`git-submodule`、`devops-release` 三条迁 qtcloud-github 仓（`assets/skills/`），改名 `qtcloud-github-commit`、`qtcloud-github-submodule`、`qtcloud-github-release`。
 
 ## 如何维护 AGENTS.md
 
