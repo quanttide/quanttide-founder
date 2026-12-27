@@ -16,6 +16,7 @@
 
 ## [Unreleased]
 
+- `.githooks/pre-commit` 改回直接 `qtfounder git hook run pre-commit`：`qtfounder infra` 命令组 2026-12-27 下线（宿主迁到 `qtcloud-infra` 的 `src/cli`，只调 provider，不含本地订阅调度），原先 `exec qtfounder infra fire pre-commit` 那一行会让提交被 `unrecognized subcommand` 拦在闸门里；订阅表里那条 `gate` 随之失效
 - Skill 四条全部迁出至 qtcloud-github 仓 `assets/skills/`：`git-commit` → `qtcloud-github-commit`、`git-submodule` → `qtcloud-github-submodule`、`devops-release` → `qtcloud-github-release`、`devops-audit` → `qtcloud-github-audit`；本仓 `.agents/skills/` 清空
 - fiction 内容三处（context/insight/journal 下的 `fiction/`）迁至 quanttide-*-of-fiction-production：创作土壤保留在 `assets/fiction`，领域内容归 fiction 领域
 
